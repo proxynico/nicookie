@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 100 100" fill="none" role="img" aria-labelledby="title description">
+  <title id="title">nicookie</title>
+  <desc id="description">A cookie with a bite out of it on a brown rounded square.</desc>
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9A6438"/>
+      <stop offset="1" stop-color="#4E2F17"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" rx="23" fill="url(#tile)"/>
+  <circle cx="50" cy="52" r="32" fill="#F4D7A8"/>
+  <g fill="#4E2F17">
+    <circle cx="38" cy="40" r="4.5"/><circle cx="56" cy="46" r="4"/><circle cx="36" cy="60" r="4"/>
+    <circle cx="52" cy="66" r="5"/><circle cx="66" cy="60" r="3.5"/><circle cx="46" cy="52" r="2.5"/>
+  </g>
+  <circle cx="76" cy="27" r="12" fill="url(#tile)"/>
+  <circle cx="83" cy="43" r="9" fill="url(#tile)"/>
+</svg>

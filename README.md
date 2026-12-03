@@ -1,4 +1,16 @@
-# nicookie
+<p align="center">
+  <img src="assets/nicookie-icon.svg" width="96" height="96" alt="nicookie icon: a cookie with a bite out of it">
+</p>
+
+<h1 align="center">nicookie</h1>
+
+<p align="center"><b>Read your Chrome, Helium and Safari cookies on macOS, for local tools.</b></p>
+
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License: MIT"></a>
+  <a href="#use-the-command"><img src="https://img.shields.io/badge/platform-macOS-lightgrey" alt="Platform: macOS"></a>
+  <a href="https://bun.sh"><img src="https://img.shields.io/badge/runs%20on-Bun-lightgrey" alt="Runs on Bun"></a>
+</p>
 
 nicookie reads the cookies that Chrome, Helium and Safari hold for a site. It runs on macOS under [Bun](https://bun.sh), as a command and as a TypeScript library with no dependencies. Local tools use it to act with a session you already signed in to.
 
@@ -73,7 +85,7 @@ The option and cookie types are in [`src/index.ts`](src/index.ts) and [`src/cook
 - A value it cannot decrypt, or whose host hash does not match. The profile's warning counts them.
 - Windows, Linux, Node.js and every other browser.
 
-## Develop
+## Development
 
 ```bash
 bun install --frozen-lockfile
@@ -82,6 +94,6 @@ bun run check   # format, types, lint, tests with coverage
 
 The tests build a made-up home folder with real cookie databases and a stand-in `security` command. They never read your browsers or your Keychain.
 
-## Credit and license
+## License
 
 nicookie began as a fork of [Sweet Cookie](https://github.com/steipete/sweet-cookie) by Peter Steinberger and no longer follows it. MIT. See [LICENSE](LICENSE).
