@@ -1,0 +1,7 @@
+# Risk paths: what a change to one needs is in sudxhome's approvals.md.
+version: 1
+pull_request: always
+risk:
+  access:
+    - src/
+    - package.json
